@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-28T13:50:18.918522+00:00",
+  "updatedAt": "2026-11-28T21:29:54.561547+00:00",
   "quotes": [
     {
       "symbol": "^NSEI",
       "label": "NIFTY 50",
       "unit": "index",
-      "fetchedAt": "2026-11-28T13:50:18.918522+00:00",
+      "fetchedAt": "2026-11-28T21:29:54.561547+00:00",
       "price": 25607.2,
       "previousClose": 25800.6,
       "change": -193.4,
@@ -16,18 +16,18 @@
       "symbol": "GOLDBEES.NS",
       "label": "Gold India (Gold BeES, NSE)",
       "unit": "per unit",
-      "fetchedAt": "2026-11-28T13:50:18.918522+00:00",
-      "price": 103.78,
+      "fetchedAt": "2026-11-28T21:29:54.561547+00:00",
+      "price": 103.7,
       "previousClose": 102.21,
-      "change": 1.57,
-      "changePercent": 1.5361,
+      "change": 1.49,
+      "changePercent": 1.4578,
       "currency": "INR"
     },
     {
       "symbol": "GC=F",
       "label": "Gold USA (COMEX)",
       "unit": "per troy oz",
-      "fetchedAt": "2026-11-28T13:50:18.918522+00:00",
+      "fetchedAt": "2026-11-28T21:29:54.561547+00:00",
       "price": 3668.5,
       "previousClose": 3651.4,
       "change": 17.1,
@@ -38,7 +38,7 @@
       "symbol": "^GSPC",
       "label": "US Stock Market (S&P 500)",
       "unit": "index",
-      "fetchedAt": "2026-11-28T13:50:18.918522+00:00",
+      "fetchedAt": "2026-11-28T21:29:54.561547+00:00",
       "price": 7297.49,
       "previousClose": 7175.83,
       "change": 121.66,
@@ -49,11 +49,11 @@
       "symbol": "MAFANG.NS",
       "label": "Mirae Asset NYSE FANG+ ETF",
       "unit": "per unit",
-      "fetchedAt": "2026-11-28T13:50:18.918522+00:00",
-      "price": 236.2,
+      "fetchedAt": "2026-11-28T21:29:54.561547+00:00",
+      "price": 236.5,
       "previousClose": 219.76,
-      "change": 16.44,
-      "changePercent": 7.4809,
+      "change": 16.74,
+      "changePercent": 7.6174,
       "currency": "INR"
     }
   ]
