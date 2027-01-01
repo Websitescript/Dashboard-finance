@@ -1,33 +1,33 @@
 {
-  "updatedAt": "2027-01-01T09:59:35.252618+00:00",
+  "updatedAt": "2027-01-01T18:04:01.483710+00:00",
   "quotes": [
     {
       "symbol": "^NSEI",
       "label": "NIFTY 50",
       "unit": "index",
-      "fetchedAt": "2027-01-01T09:59:35.252618+00:00",
-      "price": 25297.1,
+      "fetchedAt": "2027-01-01T18:04:01.483710+00:00",
+      "price": 25275.5,
       "previousClose": 25390.65,
-      "change": -93.55,
-      "changePercent": -0.3684,
+      "change": -115.15,
+      "changePercent": -0.4535,
       "currency": "INR"
     },
     {
       "symbol": "GOLDBEES.NS",
       "label": "Gold India (Gold BeES, NSE)",
       "unit": "per unit",
-      "fetchedAt": "2027-01-01T09:59:35.252618+00:00",
-      "price": 101.77,
+      "fetchedAt": "2027-01-01T18:04:01.483710+00:00",
+      "price": 101.67,
       "previousClose": 102.11,
-      "change": -0.34,
-      "changePercent": -0.333,
+      "change": -0.44,
+      "changePercent": -0.4309,
       "currency": "INR"
     },
     {
       "symbol": "GC=F",
       "label": "Gold USA (COMEX)",
       "unit": "per troy oz",
-      "fetchedAt": "2027-01-01T09:59:35.252618+00:00",
+      "fetchedAt": "2027-01-01T18:04:01.483710+00:00",
       "price": 3588.9,
       "previousClose": 3603.1,
       "change": -14.2,
@@ -38,7 +38,7 @@
       "symbol": "^GSPC",
       "label": "US Stock Market (S&P 500)",
       "unit": "index",
-      "fetchedAt": "2027-01-01T09:59:35.252618+00:00",
+      "fetchedAt": "2027-01-01T18:04:01.483710+00:00",
       "price": 7265.61,
       "previousClose": 7378.44,
       "change": -112.83,
@@ -49,11 +49,11 @@
       "symbol": "MAFANG.NS",
       "label": "Mirae Asset NYSE FANG+ ETF",
       "unit": "per unit",
-      "fetchedAt": "2027-01-01T09:59:35.252618+00:00",
-      "price": 229.8,
+      "fetchedAt": "2027-01-01T18:04:01.483710+00:00",
+      "price": 229.85,
       "previousClose": 226.49,
-      "change": 3.31,
-      "changePercent": 1.4614,
+      "change": 3.36,
+      "changePercent": 1.4835,
       "currency": "INR"
     }
   ]
